@@ -1,43 +1,70 @@
-# 💫 About Me:
-- 🎓 Concluí o **Técnico Integrado em Informática pelo IFPB Campus Cajazeiras** e hoje curso **Análise e Desenvolvimento de Sistemas (ADS)** no mesmo campus — aprovado na **primeira chamada regular** pelo ENEM
-- 🏫 Minha formação no ensino médio técnico me deu base prática em computação desde cedo, unindo teoria, laboratório e projetos reais
-- 🧑‍🏫 Tenho vivência prática em **monitoria e ensino**, apoiando tanto alunos ingressantes quanto estudantes adultos da educação profissional
-- 🌱 Atualmente focado em evoluir na graduação em ADS, aprofundando lógica de programação, desenvolvimento web e banco de dados
-- 💬 Fique à vontade para perguntar sobre meus projetos ou trocar uma ideia!
-- ⚡ *"Qualquer um pode escrever um código que um computador entenda. Bons programadores escrevem códigos que humanos entendam."* — Martin Fowler
+<div align="center">
+
+<!-- Banner de topo com visual mais tecnológico -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:0d1117&height=160&section=header&text=Jos%C3%A9%20Erick&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=ADS%20Student%20%7C%20IT%20Technician%20%40%20IFPB%20Cajazeiras&descAlignY=60&descSize=16" width="100%"/>
+
+<br/>
+
+<!-- Links Sociais com visual mais moderno e impactante -->
+<a href="https://www.linkedin.com/in/jos%C3%A9-erick-01aa98345/" target="_blank">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="32"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://www.instagram.com/szl.erick_/" target="_blank">
+  <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="32"/>
+</a>
+
+</div>
 
 ---
 
-## 🧑‍🏫 Experiências em Monitoria:
-- **Algoritmos e Lógica de Programação (12 meses):** Atuei no 2º ano do ensino médio apoiando alunos ingressantes do 1º ano na construção da base lógica, resolução de exercícios e prática em laboratório.
-- **Informática Básica — EJA-EPT e Técnico Subsequente (4 meses):** Aprovado para atuar no turno da noite com turmas de educação de adultos — **Técnico em Meio Ambiente (EJA-EPT)** e **Técnico Subsequente em Eletromecânica**. Encerrei o ciclo para focar nos estudos do ENEM, o que resultou na aprovação em ADS na primeira chamada regular.
+### `01.` Sobre
+
+Sou **Técnico em Informática** pelo **IFPB Campus Cajazeiras** (Ensino Médio Integrado) e atualmente curso **Análise e Desenvolvimento de Sistemas (ADS)** no mesmo campus, aprovado na primeira chamada regular pelo ENEM.
+
+Minha base vem da combinação entre prática de laboratório, projetos reais e experiência com monitoria. Hoje foco em fortalecer fundamentos de lógica de programação, desenvolvimento web e banco de dados.
 
 ---
 
-## 🔬 Projeto em Destaque — TCC (2025):
+### `02.` Experiência em Monitoria
+
+| Período | Disciplina | Público e Atuação |
+| :--- | :--- | :--- |
+| **12 meses** | Algoritmos e Lógica de Programação | Atuação no 2º ano do Ensino Médio auxiliando ingressantes do 1º ano em lógica, exercícios e prática em laboratório. |
+| **4 meses** | Informática Básica | Turno noturno com turmas de adultos (**EJA-EPT em Meio Ambiente** e **Técnico Subsequente em Eletromecânica**). Ciclo encerrado para foco no ENEM. |
+
+---
+
+### `03.` Projeto em Destaque — TCC (2025)
+
 **Tour Virtual IFPB-CZ 360°: Mapeamento e Integração de Novos Blocos de Salas e Laboratórios**
 
-Projeto desenvolvido em equipe (eu e mais 3 amigos) com o objetivo de permitir que qualquer pessoa — como novos estudantes, candidatos de processos seletivos ou visitantes — conheça os ambientes internos do campus de forma interativa pelo Google Maps.
-- **Como foi feito:** Captura de imagens em 360° em pontos estratégicos do campus, criação do trajeto virtual no **GoThru** e publicação integrada ao **Google Street View**.
-- **Legado:** Concluído em **2025** e continuado em **2026** por uma nova equipe de 3 estudantes.
+Projeto em equipe (4 integrantes) que permite a visitantes, candidatos e novos estudantes explorarem os ambientes internos do campus diretamente pelo Google Maps.
+
+- **Execução:** captura de imagens em 360° em pontos estratégicos, montagem do percurso virtual no **GoThru** e publicação no **Google Street View**.
+- **Continuidade:** finalizado em **2025** e continuado em **2026** por uma nova equipe de 3 estudantes.
 
 ---
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/szl.erick_/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jos%C3%A9-erick-01aa98345/)
+### `04.` Tech Stack
+
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,c,js,html,css,mysql,git,github&theme=dark" />
+  </a>
+</div>
 
 ---
 
-## 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+### `05.` GitHub Metrics
 
----
+<div align="center">
+  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=j-erickl&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
+  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=j-erickl&layout=compact&theme=github_dark&hide_border=true" />
+</div>
 
-## 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=j-erickl&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=j-erickl&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<br/>
 
----
-
-## 🏆 GitHub Trophies:
-[![trophy](https://github-profile-trophy.vercel.app/?username=j-erickl&theme=darkhub&no-frame=false&no-bg=false&margin-w=4)](https://github.com/ryo-ma/github-profile-trophy)
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=j-erickl&theme=github-dark-blue&hide_border=true" />
+</div>
