@@ -22,7 +22,7 @@
 
 Sou **Técnico em Informática** pelo **IFPB Campus Cajazeiras** (Ensino Médio Integrado) e atualmente curso **Análise e Desenvolvimento de Sistemas (ADS)** no mesmo campus, aprovado na primeira chamada regular pelo ENEM.
 
-Minha base vem da combinação entre prática de laboratório, projetos reais e experiência com monitoria. Hoje foco em fortalecer fundamentos de lógica de programação, desenvolvimento web e banco de dados.
+Minha base vem da combinação entre prática de laboratório, projetos reais e experiência com monitoria. Hoje foco em fortalecer fundamentos de lógica de programação, desenvolvimento web, banco de dados e outras áreas da tecnologia, consolidando a base que tenho e em busca dos conhecimentos do curso de ADS.
 
 ---
 
@@ -59,8 +59,7 @@ Projeto em equipe (4 integrantes) que permite a visitantes, candidatos e novos e
 ### `05.` GitHub Metrics
 
 <div align="center">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=j-erickl&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=j-erickl&layout=compact&theme=github_dark&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=j-erickl&theme=github-dark-blue&hide_border=true" />
 </div>
 
 <br/>
