@@ -39,7 +39,7 @@ Minha base vem da combinação entre prática de laboratório, projetos reais e 
 
 **Tour Virtual IFPB-CZ 360°: Mapeamento e Integração de Novos Blocos de Salas e Laboratórios**
 
-Projeto em equipe (4 integrantes) que permite a visitantes, candidatos e novos estudantes explorarem os ambientes internos do campus diretamente pelo Google Maps.
+Projeto em equipe (3 integrantes) que permite a visitantes, candidatos e novos estudantes explorarem os ambientes internos do campus diretamente pelo Google Maps.
 
 - **Execução:** captura de imagens em 360° em pontos estratégicos, montagem do percurso virtual no **GoThru** e publicação no **Google Street View**.
 - **Continuidade:** finalizado em **2025** e continuado em **2026** por uma nova equipe de 3 estudantes.
